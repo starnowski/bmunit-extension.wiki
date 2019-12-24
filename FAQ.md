@@ -1,6 +1,8 @@
-* **java.lang.NoClassDefFoundError: com/sun/tools/attach/AgentInitializationException**
+Known issues:
+* [java.lang.NoClassDefFoundError: com/sun/tools/attach/AgentInitializationException](#agentinitializationexception)
 
 
+# AgentInitializationException
 If you facing any issue with a message about no definition for class com.sun.tools.attach.AgentInitializationException (there is an example stack trace below) during running tests in your idea then you should attach a certain jar file.
 Your JDK installation should contain this jar in a directory {JDK_INSTALLATION_DIR}/lib/tools.jar.
 
