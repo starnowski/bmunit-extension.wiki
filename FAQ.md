@@ -39,24 +39,24 @@ Caused by: java.lang.ClassNotFoundException: com.sun.tools.attach.AgentInitializ
 `
 ### AgentInitializationException IntelliJ
 If you observe such error in your Intellij:
-![IntelliJ1](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_1.PNG)
+![AgentInitializationException_IntelliJ1](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_1.PNG)
 
 Then you need to from the main menu, select "File->Project Structure..." 
 
-![IntelliJ2](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_2.png)
+![AgentInitializationException_IntelliJ2](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_2.png)
 
 In the "Libraries" section, add a new Java library:
 
-![IntelliJ3](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_3.png)
+![AgentInitializationException_IntelliJ3](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_3.png)
 
 Find the tool.jar library file in the lib subdirectory of your JDK installation directory. Usually, the JDK installation directory is the same directory where the JAVA_HOME environment variable is pointing.
 
-![IntelliJ4](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_4.png)
+![AgentInitializationException_IntelliJ4](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_4.png)
 
 Select all modules which contain tests with the "BMUnitMethodRule"
 
-![IntelliJ5](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_5.png)
+![AgentInitializationException_IntelliJ5](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_5.png)
 
 After applying configuration changes the "AgentInitializationException" exception should not occur.
 
-![IntelliJ6](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_6_final.PNG)
+![AgentInitializationException_IntelliJ6](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_6_final.PNG)
