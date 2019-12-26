@@ -2,10 +2,10 @@ Known issues:
 * [java.lang.NoClassDefFoundError: com/sun/tools/attach/AgentInitializationException](#agentinitializationexception)
 
 
-# AgentInitializationException
+## AgentInitializationException
 If you facing any issue with a message about no definition for class com.sun.tools.attach.AgentInitializationException (there is an example stack trace below) during running tests in your idea then you should attach a certain jar file.
 Your JDK installation should contain this jar in a directory {JDK_INSTALLATION_DIR}/lib/tools.jar.
-Below there is description how resolve such issue in the [IntelliJ](#agentinitializationexception-intellij) idea.
+Below there is a description of how to resolve such an issue in the [IntelliJ](#agentinitializationexception-intellij) idea.
 
 `
 java.lang.NoClassDefFoundError: com/sun/tools/attach/AgentInitializationException
@@ -37,7 +37,7 @@ Caused by: java.lang.ClassNotFoundException: com.sun.tools.attach.AgentInitializ
 	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
 	... 21 more
 `
-# AgentInitializationException IntelliJ
+### AgentInitializationException IntelliJ
 If you observe such error in your Intellij:
 ![IntelliJ1](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_1.PNG)
 
@@ -45,8 +45,10 @@ Then you need to from the main menu, select "File->Project Structure..."
 
 ![IntelliJ2](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_2.png)
 
-In the "Libraries" section, add new java library:
+In the "Libraries" section, add a new Java library:
 
 ![IntelliJ3](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_3.png)
 
+Find the tool.jar library file in the lib subdirectory of your JDK installation directory. Usually, the JDK installation directory is the same directory where the JAVA_HOME environment variable is pointing.
 
+![IntelliJ4](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_4.png)
