@@ -52,3 +52,11 @@ In the "Libraries" section, add a new Java library:
 Find the tool.jar library file in the lib subdirectory of your JDK installation directory. Usually, the JDK installation directory is the same directory where the JAVA_HOME environment variable is pointing.
 
 ![IntelliJ4](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_4.png)
+
+Select all modules which contain tests with the "BMUnitMethodRule"
+
+![IntelliJ5](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_5.png)
+
+After applying configuration changes the "AgentInitializationException" exception should not occur.
+
+![IntelliJ6](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_6_final.PNG)
