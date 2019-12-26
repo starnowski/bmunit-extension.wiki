@@ -39,14 +39,14 @@ Caused by: java.lang.ClassNotFoundException: com.sun.tools.attach.AgentInitializ
 `
 # AgentInitializationException IntelliJ
 If you observe such error in your Intellij:
-[![IntelliJ1](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_1.PNG)]
+![IntelliJ1](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_1.PNG)
 
 Then you need to from the main menu, select "File->Project Structure..." 
 
-[![IntelliJ2](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_2.png)]
+![IntelliJ2](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_2.png)
 
 In the "Libraries" section, add new java library:
 
-[![IntelliJ3](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_3.png)]
+![IntelliJ3](https://github.com/starnowski/bmunit-extension/raw/wiki/wiki/issues/AgentInitializationException/Idea_issue_3.png)
 
 
