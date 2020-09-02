@@ -1,6 +1,6 @@
-Project besides the central maven repository is also published in [Bintray](https://bintray.com/starnowski/bmunit-extension/bmunit-extension) repository.
-To download dependencies it is required to add information about repository in "pom.xml" file.
-Project is also available from [other](#other-maven-repositories) repositories.
+Project besides the central maven repository is also published in the [Bintray](https://bintray.com/starnowski/bmunit-extension/bmunit-extension) repository.
+To download dependencies it is required to add information about the repository in "pom.xml" file.
+The project is also available from [other](#other-maven-repositories) repositories.
 
 ###### Repository in pom
 ```xml
